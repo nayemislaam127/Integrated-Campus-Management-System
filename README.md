@@ -1,1 +1,0 @@
-# Integrated-Campus-Management-System
